@@ -1,0 +1,71 @@
+//Trabalho Movimentos do Xadrez
+#include <stdio.h>
+
+int main() {
+    int opcao;
+
+    printf("=====================================\n");
+    printf("      MOVIMENTOS DAS PECAS DE XADREZ\n");
+    printf("=====================================\n\n");
+
+    printf("Escolha uma peca para saber como ela se movimenta:\n");
+    printf("1 - Peao\n");
+    printf("2 - Torre\n");
+    printf("3 - Cavalo\n");
+    printf("4 - Bispo\n");
+    printf("5 - Rainha\n");
+    printf("6 - Rei\n\n");
+    printf("Digite o numero da peca: ");
+    scanf("%d", &opcao);
+
+    printf("\n");
+
+    switch (opcao) {
+        case 1:
+            printf("Voce escolheu o Peao!\n");
+            printf("O peao anda sempre uma casa para frente.\n");
+            printf("Mas se for o primeiro movimento dele, pode andar duas casas.\n");
+            printf("Ah, e ele captura as pecas inimigas na diagonal.\n");
+            break;
+
+        case 2:
+            printf("Voce escolheu a Torre!\n");
+            printf("A torre anda em linha reta - pode ser para frente, para tras ou para os lados.\n");
+            printf("Ela pode ir quantas casas quiser, desde que o caminho esteja livre.\n");
+            break;
+
+        case 3:
+            printf("Voce escolheu o Cavalo!\n");
+            printf("O cavalo e diferente: ele se move em formato de 'L'.\n");
+            printf("Sao duas casas em uma direcao e depois uma para o lado.\n");
+            printf("E o mais legal: ele pode pular por cima de outras pecas!\n");
+            break;
+
+        case 4:
+            printf("Voce escolheu o Bispo!\n");
+            printf("O bispo se movimenta nas diagonais do tabuleiro.\n");
+            printf("Ele pode andar quantas casas quiser, mas sempre na mesma cor.\n");
+            break;
+
+        case 5:
+            printf("Voce escolheu a Rainha!\n");
+            printf("A rainha e a peca mais poderosa do jogo.\n");
+            printf("Ela pode andar em qualquer direcao - horizontal, vertical ou diagonal -\n");
+            printf("e quantas casas quiser.\n");
+            break;
+
+        case 6:
+            printf("Voce escolheu o Rei!\n");
+            printf("O rei se move apenas uma casa por vez, em qualquer direcao.\n");
+            printf("Ele e a peca mais importante - se o rei cair em xeque-mate, o jogo acaba!\n");
+            break;
+
+        default:
+            printf("Opcao invalida. Escolha um numero entre 1 e 6.\n");
+            break;
+    }
+
+    printf("\nObrigado por jogar! Ate a proxima!\n");
+
+    return 0;
+}
